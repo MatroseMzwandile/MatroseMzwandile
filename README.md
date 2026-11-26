@@ -41,7 +41,7 @@ I'm learning to build reliable, secure systems with **Python, Java, SQL and Linu
 
 ## Let's connect
 
-- LinkedIn: [](www.linkedin.com/in/mzwandile-matrose)
+- LinkedIn: [**Mzwandile Matrose**](www.linkedin.com/in/mzwandile-matrose)
 
 ---
 
